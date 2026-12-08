@@ -142,6 +142,7 @@ The best ML research agents share these traits:
 | [MLAgentBench](https://github.com/snap-stanford/MLAgentBench) | 335 | Stanford. 13 end-to-end ML experimentation tasks (CIFAR-10, BabyLM, etc.). | LangChain/AutoGPT agents, multi-LLM support |
 | [ML-Bench](https://github.com/gersteinlab/ML-Bench) | 316 | Yale. Evaluating LLMs and agents on repository-level ML code. | Real-world ML codebase evaluation |
 | [mlrbench](https://github.com/chchenhui/mlrbench) | 24 | 201 tasks from ICLR/ICML/NeurIPS workshops for open-ended ML research evaluation. | MLR-Agent scaffold, MLR-Judge automated review |
+| [Bench-DoReMi](https://github.com/HeartyHaven/Bench-DoReMi) | 3 | MBZUAI. 65 faulty classifiers (image, text, tabular) that LLM agents must repair by editing weights, keeping accuracy on other inputs. | Varies examples, tool access and fault disclosure; [paper](https://arxiv.org/abs/2612.04093) |
 
 ## MLOps & Platform Agents
 
