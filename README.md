@@ -68,6 +68,7 @@ LLM-powered agents are fundamentally transforming ML research and engineering â€
 | [AI-Researcher](https://github.com/HKUDS/AI-Researcher) | 5k | Autonomously identifies research gaps and executes full research pipeline. **NeurIPS 2025 Spotlight**. | Writer Agent for hierarchical paper generation, web GUI |
 | [AgentLaboratory](https://github.com/SamuelSchmidgall/AgentLaboratory) | 5.4k | End-to-end autonomous research workflow with specialized LLM agents. Introduced AgentRxiv preprint server. | Literature review -> experimentation -> report writing |
 | [Auto-Research](https://github.com/openags/Auto-Research) | 13 | Framework for fully automated research agents across the entire scientific lifecycle. | Dual-layer memory, Docker/SSH sandbox, session persistence |
+| [ReMynd](https://remyndai.com) | - | Local photographic memory for your Mac and your AI agents. | - |
 
 <details>
 <summary><b>What makes a good ML research agent?</b></summary>
